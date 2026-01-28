@@ -1,0 +1,300 @@
+{"text": "track my order", "label": "order_tracking"}
+{"text": "where is my package", "label": "order_tracking"}
+{"text": "order status", "label": "order_tracking"}
+{"text": "Can you tell me where my parcel is?", "label": "order_tracking"}
+{"text": "I want to see the tracking for my recent purchase.", "label": "order_tracking"}
+{"text": "When will my package arrive?", "label": "order_tracking"}
+{"text": "Show me the progress of my shipment.", "label": "order_tracking"}
+{"text": "Is my order on its way?", "label": "order_tracking"}
+{"text": "Provide a status update for order #12345.", "label": "order_tracking"}
+{"text": "I'm looking for the tracking number of my last order.", "label": "order_tracking"}
+{"text": "Check the delivery status of my shoes.", "label": "order_tracking"}
+{"text": "How do I track my delivery?", "label": "order_tracking"}
+{"text": "Where is my item currently located?", "label": "order_tracking"}
+{"text": "Has my order been shipped yet?", "label": "order_tracking"}
+{"text": "I haven't seen an update on my delivery in two days.", "label": "order_tracking"}
+{"text": "What's the estimated arrival time for my order?", "label": "order_tracking"}
+{"text": "Can I get a tracking link for my parcel?", "label": "order_tracking"}
+{"text": "Is there a way to see where my order is right now?", "label": "order_tracking"}
+{"text": "My tracking shows it's in transit, where is that?", "label": "order_tracking"}
+{"text": "Status of my order please.", "label": "order_tracking"}
+{"text": "Where is my package from yesterday?", "label": "order_tracking"}
+{"text": "Track shipment for me.", "label": "order_tracking"}
+{"text": "Information about my delivery.", "label": "order_tracking"}
+{"text": "Where can I find my order tracking?", "label": "order_tracking"}
+{"text": "Is my package at the local facility?", "label": "order_tracking"}
+{"text": "I need an update on my order.", "label": "order_tracking"}
+{"text": "Can you check my order's location?", "label": "order_tracking"}
+{"text": "My package is missing from the porch.", "label": "order_tracking"}
+{"text": "It says it arrived but I don't see it.", "label": "order_tracking"}
+{"text": "Why is my order still in the warehouse?", "label": "order_tracking"}
+{"text": "my order is late", "label": "delivery_delay"}
+{"text": "delayed delivery", "label": "delivery_delay"}
+{"text": "package not arrived", "label": "delivery_delay"}
+{"text": "My order was supposed to be here yesterday.", "label": "delivery_delay"}
+{"text": "Why is my package taking so long?", "label": "delivery_delay"}
+{"text": "I haven't received my item yet and it's past the date.", "label": "delivery_delay"}
+{"text": "My delivery is significantly delayed.", "label": "delivery_delay"}
+{"text": "Where is my package? It is overdue.", "label": "delivery_delay"}
+{"text": "The delivery date has passed but I have nothing.", "label": "delivery_delay"}
+{"text": "Can you explain why my shipment is late?", "label": "delivery_delay"}
+{"text": "My order is stuck in transit for too long.", "label": "delivery_delay"}
+{"text": "I am still waiting for my package that was due last week.", "label": "delivery_delay"}
+{"text": "Why is my shipping taking forever?", "label": "delivery_delay"}
+{"text": "My order is late, what should I do?", "label": "delivery_delay"}
+{"text": "The estimated delivery was two days ago.", "label": "delivery_delay"}
+{"text": "I need help with a late delivery.", "label": "delivery_delay"}
+{"text": "Why hasn't my package arrived yet?", "label": "delivery_delay"}
+{"text": "Still no sign of my order.", "label": "delivery_delay"}
+{"text": "It's been a week and no package.", "label": "delivery_delay"}
+{"text": "Is there a problem with my delivery? It's late.", "label": "delivery_delay"}
+{"text": "Why is there a delay on my order?", "label": "delivery_delay"}
+{"text": "My package is overdue, where is it?", "label": "delivery_delay"}
+{"text": "I'm frustrated with this shipping delay.", "label": "delivery_delay"}
+{"text": "Can you check why my order is held up?", "label": "delivery_delay"}
+{"text": "The arrival date keeps changing.", "label": "delivery_delay"}
+{"text": "My delivery is late and I need it today.", "label": "delivery_delay"}
+{"text": "Where is my late shipment?", "label": "delivery_delay"}
+{"text": "My tracking says it's still at the hub.", "label": "delivery_delay"}
+{"text": "Where is my package? It's been a while.", "label": "delivery_delay"}
+{"text": "I haven't seen an update in days.", "label": "delivery_delay"}
+{"text": "cancel my order", "label": "cancel_order"}
+{"text": "stop my order", "label": "cancel_order"}
+{"text": "terminate order", "label": "cancel_order"}
+{"text": "I want to cancel order #55443.", "label": "cancel_order"}
+{"text": "Can I stop my order before it ships?", "label": "cancel_order"}
+{"text": "Please cancel my recent order.", "label": "cancel_order"}
+{"text": "I changed my mind, cancel my purchase.", "label": "cancel_order"}
+{"text": "I need to void my order.", "label": "cancel_order"}
+{"text": "Is it too late to cancel my order?", "label": "cancel_order"}
+{"text": "Cancel my sneakers order from today.", "label": "cancel_order"}
+{"text": "I accidentally ordered twice, cancel one.", "label": "cancel_order"}
+{"text": "Stop the shipment of my order please.", "label": "cancel_order"}
+{"text": "I want to revoke my order.", "label": "cancel_order"}
+{"text": "Can you cancel my order now?", "label": "cancel_order"}
+{"text": "I need to cancel my latest shopping.", "label": "cancel_order"}
+{"text": "Please stop my order processing.", "label": "cancel_order"}
+{"text": "I don't want the item anymore, cancel it.", "label": "cancel_order"}
+{"text": "I'd like to cancel my request.", "label": "cancel_order"}
+{"text": "Can I cancel my order before it goes out?", "label": "cancel_order"}
+{"text": "I want to cancel the order I just placed.", "label": "cancel_order"}
+{"text": "Please cancel my order for the blue shirt.", "label": "cancel_order"}
+{"text": "How do I cancel an order?", "label": "cancel_order"}
+{"text": "I want to cancel my pending order.", "label": "cancel_order"}
+{"text": "Stop my order from shipping.", "label": "cancel_order"}
+{"text": "Cancel my purchase immediately.", "label": "cancel_order"}
+{"text": "I need to cancel my order #1122.", "label": "cancel_order"}
+{"text": "Can you help me cancel my order?", "label": "cancel_order"}
+{"text": "I don't want this anymore.", "label": "cancel_order"}
+{"text": "Can I get my money back for the order I just made?", "label": "cancel_order"}
+{"text": "I want to return my order before it arrives.", "label": "cancel_order"}
+{"text": "return my item", "label": "return_item"}
+{"text": "how to return", "label": "return_item"}
+{"text": "return policy", "label": "return_item"}
+{"text": "I want to return the shoes I bought.", "label": "return_item"}
+{"text": "The item is damaged, I need to return it.", "label": "return_item"}
+{"text": "How do I send back my order?", "label": "return_item"}
+{"text": "I want to return this product for a refund.", "label": "return_item"}
+{"text": "The shirt doesn't fit, can I return it?", "label": "return_item"}
+{"text": "I need to return my recent purchase.", "label": "return_item"}
+{"text": "What is your return process?", "label": "return_item"}
+{"text": "Can I return an item I opened?", "label": "return_item"}
+{"text": "I want to start a return.", "label": "return_item"}
+{"text": "Where do I send returns?", "label": "return_item"}
+{"text": "The product is not what I expected, I'm returning it.", "label": "return_item"}
+{"text": "I'd like to return my order.", "label": "return_item"}
+{"text": "How can I return this item?", "label": "return_item"}
+{"text": "I want to return my parcel.", "label": "return_item"}
+{"text": "Is it possible to return this?", "label": "return_item"}
+{"text": "I need a return label.", "label": "return_item"}
+{"text": "I want to return my order #7766.", "label": "return_item"}
+{"text": "How do I return my sneakers?", "label": "return_item"}
+{"text": "The quality is poor, I want to return it.", "label": "return_item"}
+{"text": "I'm returning my recent buy.", "label": "return_item"}
+{"text": "Can I return this within 30 days?", "label": "return_item"}
+{"text": "I want to return the electronics.", "label": "return_item"}
+{"text": "Help me with a return.", "label": "return_item"}
+{"text": "Return policy for clothes.", "label": "return_item"}
+{"text": "I don't want this order anymore.", "label": "return_item"}
+{"text": "I want a refund for this product.", "label": "return_item"}
+{"text": "Can I get my money back? The item is here.", "label": "return_item"}
+{"text": "payment failed", "label": "payment_issue"}
+{"text": "can't pay", "label": "payment_issue"}
+{"text": "card declined", "label": "payment_issue"}
+{"text": "My credit card was declined at checkout.", "label": "payment_issue"}
+{"text": "I'm having trouble paying for my order.", "label": "payment_issue"}
+{"text": "The payment page is not working.", "label": "payment_issue"}
+{"text": "My payment keeps failing.", "label": "payment_issue"}
+{"text": "Why was my transaction declined?", "label": "payment_issue"}
+{"text": "I can't complete the payment.", "label": "payment_issue"}
+{"text": "My payment method is not being accepted.", "label": "payment_issue"}
+{"text": "There was an error during payment.", "label": "payment_issue"}
+{"text": "I tried to pay but it didn't go through.", "label": "payment_issue"}
+{"text": "Why can't I pay with my card?", "label": "payment_issue"}
+{"text": "Help with a payment error.", "label": "payment_issue"}
+{"text": "The checkout says my card is invalid.", "label": "payment_issue"}
+{"text": "I'm getting a payment error message.", "label": "payment_issue"}
+{"text": "My payment won't process.", "label": "payment_issue"}
+{"text": "I can't pay for my items.", "label": "payment_issue"}
+{"text": "Why is my payment failing?", "label": "payment_issue"}
+{"text": "I'm stuck at the payment screen.", "label": "payment_issue"}
+{"text": "The payment system is down.", "label": "payment_issue"}
+{"text": "I keep getting a declined message.", "label": "payment_issue"}
+{"text": "My billing info is correct but payment fails.", "label": "payment_issue"}
+{"text": "I need help with a billing problem.", "label": "payment_issue"}
+{"text": "Why did my payment fail?", "label": "payment_issue"}
+{"text": "I can't finish my purchase because of a payment issue.", "label": "payment_issue"}
+{"text": "The card payment is failing.", "label": "payment_issue"}
+{"text": "My money was taken but the order failed.", "label": "payment_issue"}
+{"text": "I was charged twice.", "label": "payment_issue"}
+{"text": "Can I pay with a different card?", "label": "payment_issue"}
+{"text": "where is my refund", "label": "refund_query"}
+{"text": "refund status", "label": "refund_query"}
+{"text": "when will I get my refund", "label": "refund_query"}
+{"text": "I'm waiting for my refund to show up.", "label": "refund_query"}
+{"text": "When will I get my money back for my return?", "label": "refund_query"}
+{"text": "Can you check the status of my refund?", "label": "refund_query"}
+{"text": "How long does a refund take?", "label": "refund_query"}
+{"text": "I haven't received my refund yet.", "label": "refund_query"}
+{"text": "Is my refund processed?", "label": "refund_query"}
+{"text": "I returned my item, where is the refund?", "label": "refund_query"}
+{"text": "Show me my refund history.", "label": "refund_query"}
+{"text": "I'm looking for a refund on order #8877.", "label": "refund_query"}
+{"text": "Has my refund been issued?", "label": "refund_query"}
+{"text": "Why is my refund taking so long?", "label": "refund_query"}
+{"text": "I need an update on my refund.", "label": "refund_query"}
+{"text": "Where can I see my refund?", "label": "refund_query"}
+{"text": "How do I get my money back?", "label": "refund_query"}
+{"text": "I'm still waiting for my money.", "label": "refund_query"}
+{"text": "When will the refund reach my bank?", "label": "refund_query"}
+{"text": "I want a refund for my cancelled order.", "label": "refund_query"}
+{"text": "Has the money been refunded?", "label": "refund_query"}
+{"text": "Check my refund status please.", "label": "refund_query"}
+{"text": "I need my refund now.", "label": "refund_query"}
+{"text": "Where is my money?", "label": "refund_query"}
+{"text": "Refund for my order.", "label": "refund_query"}
+{"text": "I haven't got my refund.", "label": "refund_query"}
+{"text": "When is the refund coming?", "label": "refund_query"}
+{"text": "I was charged for an order I didn't make.", "label": "refund_query"}
+{"text": "My payment was a mistake, give it back.", "label": "refund_query"}
+{"text": "I want to return this and get paid.", "label": "refund_query"}
+{"text": "is it in stock", "label": "product_stock"}
+{"text": "product availability", "label": "product_stock"}
+{"text": "check stock", "label": "product_stock"}
+{"text": "Are these sneakers in stock?", "label": "product_stock"}
+{"text": "Is the blue shirt available in size M?", "label": "product_stock"}
+{"text": "Do you have this item in your warehouse?", "label": "product_stock"}
+{"text": "I want to check if this product is in stock.", "label": "product_stock"}
+{"text": "Is this product currently available?", "label": "product_stock"}
+{"text": "How many of these do you have left?", "label": "product_stock"}
+{"text": "Can you tell me if this is in stock?", "label": "product_stock"}
+{"text": "I'm looking for the availability of this watch.", "label": "product_stock"}
+{"text": "Is this item sold out?", "label": "product_stock"}
+{"text": "Do you have any more of these?", "label": "product_stock"}
+{"text": "I want to know if this is in stock.", "label": "product_stock"}
+{"text": "Is the stock level high for this?", "label": "product_stock"}
+{"text": "Check stock for me please.", "label": "product_stock"}
+{"text": "Is this item ready for shipping?", "label": "product_stock"}
+{"text": "Are there any units left?", "label": "product_stock"}
+{"text": "Is it available for purchase?", "label": "product_stock"}
+{"text": "I want to buy this, is it in stock?", "label": "product_stock"}
+{"text": "Check availability for order.", "label": "product_stock"}
+{"text": "Do you have this in stock?", "label": "product_stock"}
+{"text": "Is the item still in stock?", "label": "product_stock"}
+{"text": "Show me the stock for this.", "label": "product_stock"}
+{"text": "Is this available?", "label": "product_stock"}
+{"text": "In stock?", "label": "product_stock"}
+{"text": "Stock inquiry.", "label": "product_stock"}
+{"text": "When will this be back in stock?", "label": "product_stock"}
+{"text": "Notify me when this is ready.", "label": "product_stock"}
+{"text": "I want this but it says out of stock.", "label": "product_stock"}
+{"text": "notify me when in stock", "label": "restock_request"}
+{"text": "restock notification", "label": "restock_request"}
+{"text": "when will it be back", "label": "restock_request"}
+{"text": "Can you notify me when the blue shirt is back?", "label": "restock_request"}
+{"text": "I want to be alerted when this is in stock.", "label": "restock_request"}
+{"text": "When will you restock these sneakers?", "label": "restock_request"}
+{"text": "Please let me know when this item is available again.", "label": "restock_request"}
+{"text": "Is there a waiting list for this item?", "label": "restock_request"}
+{"text": "I want a restock alert.", "label": "restock_request"}
+{"text": "When is the next shipment of these coming?", "label": "restock_request"}
+{"text": "Notify me for restock please.", "label": "restock_request"}
+{"text": "I'd like to be notified when this is back in stock.", "label": "restock_request"}
+{"text": "When will this be available for purchase again?", "label": "restock_request"}
+{"text": "Put me on the restock notification list.", "label": "restock_request"}
+{"text": "Can I get an email when this is back?", "label": "restock_request"}
+{"text": "I want to know when this is restocked.", "label": "restock_request"}
+{"text": "When are you getting more of these?", "label": "restock_request"}
+{"text": "Please alert me when it's back.", "label": "restock_request"}
+{"text": "When will it be restocked?", "label": "restock_request"}
+{"text": "I'm waiting for a restock of this.", "label": "restock_request"}
+{"text": "Tell me when this is in stock.", "label": "restock_request"}
+{"text": "Restock notification for size L.", "label": "restock_request"}
+{"text": "Can you email me for restock?", "label": "restock_request"}
+{"text": "When will this item return?", "label": "restock_request"}
+{"text": "I need a restock update.", "label": "restock_request"}
+{"text": "Alert me when this is available.", "label": "restock_request"}
+{"text": "When is the restock date?", "label": "restock_request"}
+{"text": "Is this item out of stock permanently?", "label": "restock_request"}
+{"text": "I want to check if you have more coming.", "label": "restock_request"}
+{"text": "Can I buy this if it's not in stock yet?", "label": "restock_request"}
+{"text": "can't login", "label": "account_access"}
+{"text": "login issue", "label": "account_access"}
+{"text": "password reset", "label": "account_access"}
+{"text": "I can't log into my account.", "label": "account_access"}
+{"text": "I forgot my password, help.", "label": "account_access"}
+{"text": "The login page is not working for me.", "label": "account_access"}
+{"text": "My account is locked.", "label": "account_access"}
+{"text": "I need to reset my password.", "label": "account_access"}
+{"text": "Why can't I access my account?", "label": "account_access"}
+{"text": "I'm having trouble with the login.", "label": "account_access"}
+{"text": "Can you help me log in?", "label": "account_access"}
+{"text": "I'm getting an error when I try to sign in.", "label": "account_access"}
+{"text": "My login credentials are not working.", "label": "account_access"}
+{"text": "I want to change my password.", "label": "account_access"}
+{"text": "I can't remember my username.", "label": "account_access"}
+{"text": "How do I unlock my account?", "label": "account_access"}
+{"text": "I'm stuck at the login screen.", "label": "account_access"}
+{"text": "The sign-in button is not responding.", "label": "account_access"}
+{"text": "I need a password reset link.", "label": "account_access"}
+{"text": "My account access is denied.", "label": "account_access"}
+{"text": "Why is my account disabled?", "label": "account_access"}
+{"text": "I can't log in on my phone.", "label": "account_access"}
+{"text": "Help with my account login.", "label": "account_access"}
+{"text": "I need to access my account settings.", "label": "account_access"}
+{"text": "Where do I go to log in?", "label": "account_access"}
+{"text": "I'm unable to sign into my profile.", "label": "account_access"}
+{"text": "My login is failing.", "label": "account_access"}
+{"text": "Is my account safe?", "label": "account_access"}
+{"text": "Someone changed my password.", "label": "account_access"}
+{"text": "I see a weird login on my account.", "label": "account_access"}
+{"text": "security alert", "label": "security_alert"}
+{"text": "unauthorized access", "label": "security_alert"}
+{"text": "suspicious activity", "label": "security_alert"}
+{"text": "I think my account was hacked.", "label": "security_alert"}
+{"text": "There is a suspicious login on my account.", "label": "security_alert"}
+{"text": "I didn't make this purchase, help!", "label": "security_alert"}
+{"text": "Someone else is using my account.", "label": "security_alert"}
+{"text": "I received a security alert email.", "label": "security_alert"}
+{"text": "My account has unauthorized activity.", "label": "security_alert"}
+{"text": "I want to report a security issue.", "label": "security_alert"}
+{"text": "I'm worried about my account safety.", "label": "security_alert"}
+{"text": "There's a login from a different country.", "label": "security_alert"}
+{"text": "I need to secure my account.", "label": "security_alert"}
+{"text": "Someone changed my account details.", "label": "security_alert"}
+{"text": "I suspect unauthorized access.", "label": "security_alert"}
+{"text": "Help, my account is compromised!", "label": "security_alert"}
+{"text": "I see a charge I didn't authorize.", "label": "security_alert"}
+{"text": "Is my account information safe?", "label": "security_alert"}
+{"text": "There is weird activity on my profile.", "label": "security_alert"}
+{"text": "I want to report a hack.", "label": "security_alert"}
+{"text": "My security was breached.", "label": "security_alert"}
+{"text": "Someone is trying to log into my account.", "label": "security_alert"}
+{"text": "I didn't change my password, but it's different.", "label": "security_alert"}
+{"text": "Unauthorized login detected.", "label": "security_alert"}
+{"text": "I need help with account security.", "label": "security_alert"}
+{"text": "My account was accessed by someone else.", "label": "security_alert"}
+{"text": "Check my account for security.", "label": "security_alert"}
+{"text": "I can't log in anymore, was I hacked?", "label": "security_alert"}
+{"text": "I need to change my password for safety.", "label": "security_alert"}
+{"text": "Why is my account locked for security?", "label": "security_alert"}
